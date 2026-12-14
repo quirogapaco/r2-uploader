@@ -1,0 +1,812 @@
+[
+    {
+        "slug":  "casa-vs",
+        "title":  "Casa VS",
+        "category":  "residencial",
+        "location":  "Samborondón",
+        "subLocation":  "Urb. Puerto Mocolí, Isla Mocolí",
+        "areaSqm":  440,
+        "credits":  [
+                        {
+                            "roleKey":  "design",
+                            "names":  [
+                                          "Arq. Andrés Córdova",
+                                          "Arq. Carlos Córdova"
+                                      ]
+                        },
+                        {
+                            "roleKey":  "construction",
+                            "names":  [
+                                          "Cordova Arquitectos"
+                                      ]
+                        },
+                        {
+                            "roleKey":  "structural",
+                            "names":  [
+                                          "Ing. Francisco Fernández"
+                                      ]
+                        }
+                    ],
+        "coverImage":  "proyectos/residencial/casa-vs/01-fachada-frontal.webp",
+        "gallery":  [
+                        "proyectos/residencial/casa-vs/01-fachada-frontal.webp",
+                        "proyectos/residencial/casa-vs/02-frontal-2.webp",
+                        "proyectos/residencial/casa-vs/03-sala-doble-altura.webp",
+                        "proyectos/residencial/casa-vs/04-comedor.webp",
+                        "proyectos/residencial/casa-vs/05-deck.webp",
+                        "proyectos/residencial/casa-vs/06-cocina.webp",
+                        "proyectos/residencial/casa-vs/07-1-area-tv-sala-principal-doble-altura.webp",
+                        "proyectos/residencial/casa-vs/08-cuarto-master.webp",
+                        "proyectos/residencial/casa-vs/09-bano-master.webp",
+                        "proyectos/residencial/casa-vs/10-1-gradas.webp",
+                        "proyectos/residencial/casa-vs/11-aerofotografia.webp",
+                        "proyectos/residencial/casa-vs/12-interior.webp"
+                    ],
+        "featured":  false
+    },
+    {
+        "slug":  "casa-entre-lagos",
+        "title":  "Casa Entre Lagos",
+        "category":  "residencial",
+        "location":  "Samborondón",
+        "subLocation":  "Urb. Entre Lagos",
+        "areaSqm":  110,
+        "credits":  [
+                        {
+                            "roleKey":  "design",
+                            "names":  [
+                                          "Arq. Andrés Córdova",
+                                          "Arq. Carlos Córdova"
+                                      ]
+                        }
+                    ],
+        "coverImage":  "proyectos/residencial/casa-entre-lagos/01-vistalago2.webp",
+        "gallery":  [
+                        "proyectos/residencial/casa-entre-lagos/01-vistalago2.webp",
+                        "proyectos/residencial/casa-entre-lagos/02-frontal.webp",
+                        "proyectos/residencial/casa-entre-lagos/03-banomaster.webp"
+                    ],
+        "featured":  false
+    },
+    {
+        "slug":  "multifamiliarz",
+        "title":  "Multifamiliar Z",
+        "category":  "residencial",
+        "location":  "Cumbayá",
+        "areaSqm":  750,
+        "credits":  [
+                        {
+                            "roleKey":  "design",
+                            "names":  [
+                                          "Arq. Andrés Córdova"
+                                      ]
+                        }
+                    ],
+        "coverImage":  "proyectos/residencial/multifamiliarz/01-ingreso.webp",
+        "gallery":  [
+                        "proyectos/residencial/multifamiliarz/01-ingreso.webp",
+                        "proyectos/residencial/multifamiliarz/02-posterior.webp",
+                        "proyectos/residencial/multifamiliarz/03-interna.webp"
+                    ],
+        "featured":  false
+    },
+    {
+        "slug":  "casaaillon",
+        "title":  "Casa Aillón",
+        "category":  "residencial",
+        "location":  "Quito",
+        "areaSqm":  160,
+        "credits":  [
+                        {
+                            "roleKey":  "design",
+                            "names":  [
+                                          "Arq. Andrés Córdova"
+                                      ]
+                        },
+                        {
+                            "roleKey":  "construction",
+                            "names":  [
+                                          "Cordova Arquitectos"
+                                      ]
+                        }
+                    ],
+        "coverImage":  "proyectos/residencial/casaaillon/01-fachada.webp",
+        "gallery":  [
+                        "proyectos/residencial/casaaillon/01-fachada.webp",
+                        "proyectos/residencial/casaaillon/02-interna.webp",
+                        "proyectos/residencial/casaaillon/03-internasuperior.webp"
+                    ],
+        "featured":  false
+    },
+    {
+        "slug":  "casat",
+        "title":  "Casa T",
+        "category":  "residencial",
+        "location":  "Ambato",
+        "areaSqm":  350,
+        "credits":  [
+                        {
+                            "roleKey":  "design",
+                            "names":  [
+                                          "Arq. Andrés Córdova",
+                                          "Arq. Carlos Córdova"
+                                      ]
+                        },
+                        {
+                            "roleKey":  "construction",
+                            "names":  [
+                                          "Cordova Arquitectos"
+                                      ]
+                        },
+                        {
+                            "roleKey":  "team",
+                            "names":  [
+                                          "Ing. Eduardo Tumbaco",
+                                          "Arq. Josué Valarezo"
+                                      ]
+                        }
+                    ],
+        "coverImage":  "proyectos/residencial/casat/01-fachada.webp",
+        "gallery":  [
+                        "proyectos/residencial/casat/01-fachada.webp",
+                        "proyectos/residencial/casat/02-areasocial.webp",
+                        "proyectos/residencial/casat/03-interior2.webp"
+                    ],
+        "featured":  false
+    },
+    {
+        "slug":  "casabr",
+        "title":  "Casa BR",
+        "category":  "residencial",
+        "location":  "Ambato",
+        "areaSqm":  160,
+        "credits":  [
+                        {
+                            "roleKey":  "design",
+                            "names":  [
+                                          "Arq. Andrés Córdova",
+                                          "Arq. Carlos Córdova"
+                                      ]
+                        },
+                        {
+                            "roleKey":  "construction",
+                            "names":  [
+                                          "Cordova Arquitectos"
+                                      ]
+                        },
+                        {
+                            "roleKey":  "team",
+                            "names":  [
+                                          "Ing. Eduardo Tumbaco",
+                                          "Arq. Josué Valarezo"
+                                      ]
+                        }
+                    ],
+        "coverImage":  "proyectos/residencial/casabr/01-fachada.webp",
+        "gallery":  [
+                        "proyectos/residencial/casabr/01-fachada.webp",
+                        "proyectos/residencial/casabr/02-sala.webp",
+                        "proyectos/residencial/casabr/03-cocinaisla.webp",
+                        "proyectos/residencial/casabr/04-cocinacomedor.webp",
+                        "proyectos/residencial/casabr/05-bano.webp"
+                    ],
+        "featured":  false
+    },
+    {
+        "slug":  "casaentremuros",
+        "title":  "Casa Entre Muros",
+        "category":  "residencial",
+        "location":  "Ambato",
+        "year":  2019,
+        "areaSqm":  230,
+        "credits":  [
+                        {
+                            "roleKey":  "design",
+                            "names":  [
+                                          "Arq. Andrés Córdova",
+                                          "Arq. Josué Valarezo"
+                                      ]
+                        }
+                    ],
+        "coverImage":  "proyectos/residencial/casaentremuros/01-fachadafrontal.webp",
+        "gallery":  [
+                        "proyectos/residencial/casaentremuros/01-fachadafrontal.webp",
+                        "proyectos/residencial/casaentremuros/02-frente.webp",
+                        "proyectos/residencial/casaentremuros/03-posterior.webp"
+                    ],
+        "featured":  false
+    },
+    {
+        "slug":  "conjunto-residencial-terravista",
+        "title":  "Conjunto Habitacional Terravista",
+        "category":  "residencial",
+        "location":  "Ambato",
+        "year":  2021,
+        "areaSqm":  2672,
+        "credits":  [
+                        {
+                            "roleKey":  "design",
+                            "names":  [
+                                          "Arq. Andrés Córdova",
+                                          "Arq. Carlos Córdova",
+                                          "Arq. Josué Valarezo"
+                                      ]
+                        }
+                    ],
+        "coverImage":  "proyectos/residencial/conjunto-residencial-terravista/01-ingreso.webp",
+        "gallery":  [
+                        "proyectos/residencial/conjunto-residencial-terravista/01-ingreso.webp",
+                        "proyectos/residencial/conjunto-residencial-terravista/02-fachadacasas.webp",
+                        "proyectos/residencial/conjunto-residencial-terravista/03-interna.webp"
+                    ],
+        "featured":  false
+    },
+    {
+        "slug":  "casa-ma",
+        "title":  "Casa MA",
+        "category":  "residencial",
+        "location":  "Baños de Agua Santa",
+        "areaSqm":  310,
+        "credits":  [
+                        {
+                            "roleKey":  "design",
+                            "names":  [
+                                          "Arq. Andrés Córdova",
+                                          "Arq. Carlos Córdova"
+                                      ]
+                        },
+                        {
+                            "roleKey":  "construction",
+                            "names":  [
+                                          "Cordova Arquitectos"
+                                      ]
+                        },
+                        {
+                            "roleKey":  "team",
+                            "names":  [
+                                          "Arq. Josué Valarezo"
+                                      ]
+                        }
+                    ],
+        "coverImage":  "proyectos/residencial/casa-ma/01-lateral.webp",
+        "gallery":  [
+                        "proyectos/residencial/casa-ma/01-lateral.webp",
+                        "proyectos/residencial/casa-ma/02-lateral.webp",
+                        "proyectos/residencial/casa-ma/03-ingreso.webp",
+                        "proyectos/residencial/casa-ma/04-salidasocial.webp"
+                    ],
+        "featured":  false
+    },
+    {
+        "slug":  "cafeteria-fundacion-guayasamin",
+        "title":  "Cafetería Fundación Guayasamin",
+        "category":  "comercial",
+        "location":  "Quito",
+        "areaSqm":  180,
+        "credits":  [
+                        {
+                            "roleKey":  "design",
+                            "names":  [
+                                          "Arq. Andrés Córdova"
+                                      ]
+                        }
+                    ],
+        "coverImage":  "proyectos/comercial/cafeteria-fundacion-guayasamin/01-exteriornoche.webp",
+        "gallery":  [
+                        "proyectos/comercial/cafeteria-fundacion-guayasamin/01-exteriornoche.webp",
+                        "proyectos/comercial/cafeteria-fundacion-guayasamin/02-intera.webp",
+                        "proyectos/comercial/cafeteria-fundacion-guayasamin/03-inrtior.webp",
+                        "proyectos/comercial/cafeteria-fundacion-guayasamin/04-interior2.webp",
+                        "proyectos/comercial/cafeteria-fundacion-guayasamin/05-interior3.webp",
+                        "proyectos/comercial/cafeteria-fundacion-guayasamin/06-interna4.webp"
+                    ],
+        "featured":  false
+    },
+    {
+        "slug":  "hoppypalms",
+        "title":  "HoppyPalms",
+        "category":  "comercial",
+        "location":  "Ambato",
+        "areaSqm":  225,
+        "credits":  [
+                        {
+                            "roleKey":  "design",
+                            "names":  [
+                                          "Arq. Andrés Córdova",
+                                          "Arq. Carlos Córdova"
+                                      ]
+                        },
+                        {
+                            "roleKey":  "construction",
+                            "names":  [
+                                          "Cordova Arquitectos"
+                                      ]
+                        },
+                        {
+                            "roleKey":  "team",
+                            "names":  [
+                                          "Ing. Eduardo Tumbaco",
+                                          "Arq. Josué Valarezo"
+                                      ]
+                        },
+                        {
+                            "roleKey":  "structural",
+                            "names":  [
+                                          "Ing. Francisco Fernández"
+                                      ]
+                        }
+                    ],
+        "coverImage":  "proyectos/comercial/hoppypalms/01-ventanas-abiertas.webp",
+        "gallery":  [
+                        "proyectos/comercial/hoppypalms/01-ventanas-abiertas.webp",
+                        "proyectos/comercial/hoppypalms/02-interna-2.webp",
+                        "proyectos/comercial/hoppypalms/03-foto-portada-horizontal.webp",
+                        "proyectos/comercial/hoppypalms/04-interna-1.webp",
+                        "proyectos/comercial/hoppypalms/05-frontal.webp",
+                        "proyectos/comercial/hoppypalms/06-interna-3.webp",
+                        "proyectos/comercial/hoppypalms/07-terraza.webp",
+                        "proyectos/comercial/hoppypalms/08-aerofotografia.webp",
+                        "proyectos/comercial/hoppypalms/09-externa-2.webp"
+                    ],
+        "featured":  false
+    },
+    {
+        "slug":  "showroompieflex",
+        "title":  "Showroom Pieflex S.A.",
+        "category":  "comercial",
+        "location":  "Ambato",
+        "areaSqm":  160,
+        "credits":  [
+                        {
+                            "roleKey":  "design",
+                            "names":  [
+                                          "Arq. Andrés Córdova",
+                                          "Arq. Carlos Córdova"
+                                      ]
+                        },
+                        {
+                            "roleKey":  "construction",
+                            "names":  [
+                                          "Cordova Arquitectos"
+                                      ]
+                        }
+                    ],
+        "coverImage":  "proyectos/comercial/showroompieflex/01-fachada.webp",
+        "gallery":  [
+                        "proyectos/comercial/showroompieflex/01-fachada.webp",
+                        "proyectos/comercial/showroompieflex/02-frente.webp",
+                        "proyectos/comercial/showroompieflex/03-interna.webp"
+                    ],
+        "featured":  false
+    },
+    {
+        "slug":  "centromedicinaalternativa",
+        "title":  "Centro de Medicina Alternativa",
+        "category":  "comercial",
+        "location":  "Ambato",
+        "areaSqm":  350,
+        "credits":  [
+                        {
+                            "roleKey":  "design",
+                            "names":  [
+                                          "Arq. Andrés Córdova"
+                                      ]
+                        }
+                    ],
+        "coverImage":  "proyectos/comercial/centromedicinaalternativa/01-esquinaexterior.webp",
+        "gallery":  [
+                        "proyectos/comercial/centromedicinaalternativa/01-esquinaexterior.webp",
+                        "proyectos/comercial/centromedicinaalternativa/02-interna.webp",
+                        "proyectos/comercial/centromedicinaalternativa/03-oficina.webp",
+                        "proyectos/comercial/centromedicinaalternativa/04-interna2.webp"
+                    ],
+        "featured":  false
+    },
+    {
+        "slug":  "lc",
+        "title":  "Proyecto LC",
+        "category":  "comercial",
+        "location":  "Quito",
+        "areaSqm":  1200,
+        "credits":  [
+                        {
+                            "roleKey":  "design",
+                            "names":  [
+                                          "Arq. Andrés Córdova",
+                                          "Arq. Carlos Córdova"
+                                      ]
+                        },
+                        {
+                            "roleKey":  "construction",
+                            "names":  [
+                                          "Cordova Arquitectos"
+                                      ]
+                        }
+                    ],
+        "coverImage":  "proyectos/comercial/lc/01-fachada.webp",
+        "gallery":  [
+                        "proyectos/comercial/lc/01-fachada.webp",
+                        "proyectos/comercial/lc/02-social.webp",
+                        "proyectos/comercial/lc/03-habitacion1.webp",
+                        "proyectos/comercial/lc/04-habitacion-2.webp",
+                        "proyectos/comercial/lc/05-habitacion3.webp",
+                        "proyectos/comercial/lc/06-gym.webp",
+                        "proyectos/comercial/lc/07-terraza.webp",
+                        "proyectos/comercial/lc/08-cocina.webp"
+                    ],
+        "featured":  false
+    },
+    {
+        "slug":  "centro-de-fisioterapia-y-rehabilitacion-paul-sambache",
+        "title":  "Centro de Fisioterapia y Rehabilitación Paúl Sambache",
+        "category":  "comercial",
+        "location":  "Ambato",
+        "areaSqm":  220,
+        "credits":  [
+                        {
+                            "roleKey":  "design",
+                            "names":  [
+                                          "Arq. Andrés Córdova",
+                                          "Arq. Carlos Córdova"
+                                      ]
+                        },
+                        {
+                            "roleKey":  "construction",
+                            "names":  [
+                                          "Cordova Arquitectos"
+                                      ]
+                        },
+                        {
+                            "roleKey":  "team",
+                            "names":  [
+                                          "Ing. Eduardo Tumbaco",
+                                          "Arq. Josué Valarezo"
+                                      ]
+                        }
+                    ],
+        "coverImage":  "proyectos/comercial/centro-de-fisioterapia-y-rehabilitacion-paul-sambache/01-fachada.webp",
+        "gallery":  [
+                        "proyectos/comercial/centro-de-fisioterapia-y-rehabilitacion-paul-sambache/01-fachada.webp",
+                        "proyectos/comercial/centro-de-fisioterapia-y-rehabilitacion-paul-sambache/02-interna.webp",
+                        "proyectos/comercial/centro-de-fisioterapia-y-rehabilitacion-paul-sambache/03-frente.webp"
+                    ],
+        "featured":  false
+    },
+    {
+        "slug":  "pabellongraiman",
+        "title":  "Pabellón Graiman",
+        "category":  "comercial",
+        "areaSqm":  210,
+        "award":  {
+                      "es":  "Concurso: 1er Lugar",
+                      "en":  "Competition: 1st Place"
+                  },
+        "credits":  [
+                        {
+                            "roleKey":  "design",
+                            "names":  [
+                                          "Arq. Andrés Córdova"
+                                      ]
+                        }
+                    ],
+        "coverImage":  "proyectos/comercial/pabellongraiman/01-exterior.webp",
+        "gallery":  [
+                        "proyectos/comercial/pabellongraiman/01-exterior.webp",
+                        "proyectos/comercial/pabellongraiman/02-interna.webp",
+                        "proyectos/comercial/pabellongraiman/03-interna.webp",
+                        "proyectos/comercial/pabellongraiman/04-externa.webp"
+                    ],
+        "featured":  false
+    },
+    {
+        "slug":  "kurgitower",
+        "title":  "Kurgi Tower",
+        "category":  "comercial",
+        "location":  "Letonia",
+        "areaSqm":  360,
+        "credits":  [
+                        {
+                            "roleKey":  "design",
+                            "names":  [
+                                          "Arq. Andrés Córdova"
+                                      ]
+                        }
+                    ],
+        "coverImage":  "proyectos/comercial/kurgitower/01-volumen.webp",
+        "gallery":  [
+                        "proyectos/comercial/kurgitower/01-volumen.webp",
+                        "proyectos/comercial/kurgitower/02-interna.webp",
+                        "proyectos/comercial/kurgitower/03-interna-2.webp"
+                    ],
+        "featured":  false
+    },
+    {
+        "slug":  "industrias-catedral",
+        "title":  "Industrias Catedral",
+        "category":  "industrial",
+        "location":  "Ambato",
+        "areaSqm":  5000,
+        "credits":  [
+                        {
+                            "roleKey":  "design",
+                            "names":  [
+                                          "Arq. Andrés Córdova",
+                                          "Arq. Carlos Córdova"
+                                      ]
+                        },
+                        {
+                            "roleKey":  "construction",
+                            "names":  [
+                                          "Cordova Arquitectos"
+                                      ]
+                        },
+                        {
+                            "roleKey":  "structural",
+                            "names":  [
+                                          "Ing. Francisco Fernández"
+                                      ]
+                        },
+                        {
+                            "roleKey":  "team",
+                            "names":  [
+                                          "Ing. Eduardo Tumbaco",
+                                          "Arq. Josué Valarezo"
+                                      ]
+                        }
+                    ],
+        "coverImage":  "proyectos/industrial/industrias-catedral/01-fachadaprincipal.webp",
+        "gallery":  [
+                        "proyectos/industrial/industrias-catedral/01-fachadaprincipal.webp",
+                        "proyectos/industrial/industrias-catedral/02-nocturno.webp",
+                        "proyectos/industrial/industrias-catedral/03-interna.webp",
+                        "proyectos/industrial/industrias-catedral/04-pasillo.webp",
+                        "proyectos/industrial/industrias-catedral/05-vistabodega.webp"
+                    ],
+        "featured":  false
+    },
+    {
+        "slug":  "agroquimicos",
+        "title":  "Agroquímicos",
+        "category":  "industrial",
+        "location":  "Ambato",
+        "areaSqm":  500,
+        "credits":  [
+                        {
+                            "roleKey":  "design",
+                            "names":  [
+                                          "Arq. Andrés Córdova"
+                                      ]
+                        }
+                    ],
+        "coverImage":  "proyectos/industrial/agroquimicos/01-esquina.webp",
+        "gallery":  [
+                        "proyectos/industrial/agroquimicos/01-esquina.webp",
+                        "proyectos/industrial/agroquimicos/02-fachadafrontal.webp",
+                        "proyectos/industrial/agroquimicos/03-ingreso.webp",
+                        "proyectos/industrial/agroquimicos/04-tienda.webp",
+                        "proyectos/industrial/agroquimicos/05-tienda-2.webp"
+                    ],
+        "featured":  false
+    },
+    {
+        "slug":  "fabricatextiles",
+        "title":  "Fábrica de Textiles",
+        "category":  "industrial",
+        "location":  "Ambato",
+        "areaSqm":  640,
+        "credits":  [
+                        {
+                            "roleKey":  "design",
+                            "names":  [
+                                          "Arq. Andrés Córdova"
+                                      ]
+                        }
+                    ],
+        "coverImage":  "proyectos/industrial/fabricatextiles/01-ingreso.webp",
+        "gallery":  [
+                        "proyectos/industrial/fabricatextiles/01-ingreso.webp",
+                        "proyectos/industrial/fabricatextiles/02-interno.webp",
+                        "proyectos/industrial/fabricatextiles/03-sala-de-reuniones.webp",
+                        "proyectos/industrial/fabricatextiles/04-fabrica.webp"
+                    ],
+        "featured":  false
+    },
+    {
+        "slug":  "molinoindustrial",
+        "title":  "Molino Industrial",
+        "category":  "industrial",
+        "location":  "Ambato",
+        "areaSqm":  1500,
+        "credits":  [
+                        {
+                            "roleKey":  "design",
+                            "names":  [
+                                          "Arq. Andrés Córdova",
+                                          "Arq. Carlos Córdova"
+                                      ]
+                        },
+                        {
+                            "roleKey":  "construction",
+                            "names":  [
+                                          "Cordova Arquitectos"
+                                      ]
+                        },
+                        {
+                            "roleKey":  "structural",
+                            "names":  [
+                                          "Ing. Francisco Fernández"
+                                      ]
+                        },
+                        {
+                            "roleKey":  "industrial",
+                            "names":  [
+                                          "F.P. Spomax S.A."
+                                      ]
+                        },
+                        {
+                            "roleKey":  "team",
+                            "names":  [
+                                          "Ing. Eduardo Tumbaco",
+                                          "Arq. Josué Valarezo"
+                                      ]
+                        }
+                    ],
+        "coverImage":  "proyectos/industrial/molinoindustrial/01-fachada.webp",
+        "gallery":  [
+                        "proyectos/industrial/molinoindustrial/01-fachada.webp",
+                        "proyectos/industrial/molinoindustrial/02-exterior.webp",
+                        "proyectos/industrial/molinoindustrial/03-exterior.webp",
+                        "proyectos/industrial/molinoindustrial/04-exterior.webp",
+                        "proyectos/industrial/molinoindustrial/05-exterior.webp",
+                        "proyectos/industrial/molinoindustrial/06-exterior.webp",
+                        "proyectos/industrial/molinoindustrial/07-foto.webp",
+                        "proyectos/industrial/molinoindustrial/08-foto.webp",
+                        "proyectos/industrial/molinoindustrial/09-foto.webp",
+                        "proyectos/industrial/molinoindustrial/10-foto.webp",
+                        "proyectos/industrial/molinoindustrial/11-foto.webp",
+                        "proyectos/industrial/molinoindustrial/12-foto.webp",
+                        "proyectos/industrial/molinoindustrial/13-foto.webp",
+                        "proyectos/industrial/molinoindustrial/14-foto.webp"
+                    ],
+        "featured":  false
+    },
+    {
+        "slug":  "plastivill",
+        "title":  "Plastivill S.A.",
+        "category":  "industrial",
+        "location":  "Parque Industrial Yaguachi",
+        "areaSqm":  450,
+        "credits":  [
+                        {
+                            "roleKey":  "design",
+                            "names":  [
+                                          "Arq. Andrés Córdova",
+                                          "Arq. Carlos Córdova"
+                                      ]
+                        },
+                        {
+                            "roleKey":  "construction",
+                            "names":  [
+                                          "Cordova Arquitectos"
+                                      ]
+                        },
+                        {
+                            "roleKey":  "structural",
+                            "names":  [
+                                          "Ing. Francisco Fernández"
+                                      ]
+                        },
+                        {
+                            "roleKey":  "interiors",
+                            "names":  [
+                                          "Carolina Pozo"
+                                      ]
+                        }
+                    ],
+        "coverImage":  "proyectos/industrial/plastivill/01-ingreso.webp",
+        "gallery":  [
+                        "proyectos/industrial/plastivill/01-ingreso.webp",
+                        "proyectos/industrial/plastivill/02-sala-de-reuniones.webp",
+                        "proyectos/industrial/plastivill/03-fachada.webp",
+                        "proyectos/industrial/plastivill/04-oficina-principal.webp",
+                        "proyectos/industrial/plastivill/05-oficina-colaboradores.webp",
+                        "proyectos/industrial/plastivill/06-foto.webp",
+                        "proyectos/industrial/plastivill/07-foto.webp",
+                        "proyectos/industrial/plastivill/08-foto.webp"
+                    ],
+        "featured":  false
+    },
+    {
+        "slug":  "biofactory",
+        "title":  "BioFactory",
+        "category":  "industrial",
+        "location":  "Ambato",
+        "areaSqm":  280,
+        "credits":  [
+                        {
+                            "roleKey":  "design",
+                            "names":  [
+                                          "Arq. Andrés Córdova"
+                                      ]
+                        }
+                    ],
+        "coverImage":  "proyectos/industrial/biofactory/01-fachada.webp",
+        "gallery":  [
+                        "proyectos/industrial/biofactory/01-fachada.webp",
+                        "proyectos/industrial/biofactory/02-exterior.webp",
+                        "proyectos/industrial/biofactory/03-interna.webp"
+                    ],
+        "featured":  false
+    },
+    {
+        "slug":  "oficontainer",
+        "title":  "OfiContainer",
+        "category":  "industrial",
+        "location":  "Ambato",
+        "areaSqm":  64,
+        "credits":  [
+                        {
+                            "roleKey":  "design",
+                            "names":  [
+                                          "Arq. Andrés Córdova",
+                                          "Arq. Carlos Córdova"
+                                      ]
+                        },
+                        {
+                            "roleKey":  "construction",
+                            "names":  [
+                                          "Cordova Arquitectos"
+                                      ]
+                        }
+                    ],
+        "coverImage":  "proyectos/industrial/oficontainer/01-oficina-interna-container.webp",
+        "gallery":  [
+                        "proyectos/industrial/oficontainer/01-oficina-interna-container.webp",
+                        "proyectos/industrial/oficontainer/02-exterior.webp",
+                        "proyectos/industrial/oficontainer/03-fachada.webp"
+                    ],
+        "featured":  false
+    },
+    {
+        "slug":  "bodegasc",
+        "title":  "Bodegas C",
+        "category":  "industrial",
+        "location":  "Ambato",
+        "areaSqm":  4000,
+        "credits":  [
+                        {
+                            "roleKey":  "design",
+                            "names":  [
+                                          "Arq. Andrés Córdova",
+                                          "Arq. Carlos Córdova"
+                                      ]
+                        },
+                        {
+                            "roleKey":  "construction",
+                            "names":  [
+                                          "Cordova Arquitectos"
+                                      ]
+                        },
+                        {
+                            "roleKey":  "structural",
+                            "names":  [
+                                          "Ing. Francisco Fernández"
+                                      ]
+                        },
+                        {
+                            "roleKey":  "team",
+                            "names":  [
+                                          "Ing. Eduardo Tumbaco",
+                                          "Arq. Josué Valarezo"
+                                      ]
+                        }
+                    ],
+        "coverImage":  "proyectos/industrial/bodegasc/01-fachada.webp",
+        "gallery":  [
+                        "proyectos/industrial/bodegasc/01-fachada.webp",
+                        "proyectos/industrial/bodegasc/02-aerofotografia.webp",
+                        "proyectos/industrial/bodegasc/03-fachada.webp"
+                    ],
+        "featured":  false
+    }
+]
